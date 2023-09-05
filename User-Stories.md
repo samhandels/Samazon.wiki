@@ -36,6 +36,7 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
+##
 ## Products
 
 ### Create Products
@@ -43,19 +44,19 @@
 * As a logged in user, I want to be able to create new Products.
   * When I'm on the `/new-product` page:
     * I can create and list a new Product.
-      * So that I can promote my Products on Itsy.
+      * So that I can promote my Products on Samazon.
 
 ### View Products
 
-* As a logged in or logged out user, I want to be able to view a selection of the most recent Itsy Products.
+* As a logged in or logged out user, I want to be able to view a selection of the most recent and promoted Samazon Products.
   * When I'm on the `/products` page:
     * I can view all products in order of most recent to least recent.
   * When I'm on the `/products/categories/<type>` page:
     * I can filter by product type.
 
-* As a logged in or logged out user, I want to be able to view a specific Product and its associated Reviews and Favorites.
+* As a logged in or logged out user, I want to be able to view a specific Product and add it to the shopping cart.
   * When I'm on the `/products/<int:id>` page:
-    * I can view the content of the Product, as well as the associated Reviews and Favorites.
+    * I can view the content of the Product and add it to my cart
 
 ### Updating Products
 
@@ -69,10 +70,42 @@
 * As a logged in user, I want to be able to delete my Products by clicking a Delete button associated with the Product anywhere that Product appears.
   * When I'm on the `/products/<int:id>` or `/users/<int:id>/products` pages:
     * I can click "Delete" to permanently delete a Product I have posted.
-      * So that when I realize I shouldn't have posted a Product, or decide to remove it from the Itsy website, I can easily remove it.
+      * So that when I realize I shouldn't have posted a Product, or decide to remove it from the Samazon website, I can easily remove it.
       * I should expect a confirmation modal before my product is permanently deleted.
 
+##
+## Shopping Cart
 
+### Creating a Shopping Cart
+
+* As a logged in user, I want a Shopping Cart to always be available.
+  * A Shopping Cart will be created when I sign up as a user.
+  * The same Shopping Cart will persist throughout different sessions.
+  * When I complete a purchase transaction, a new Shopping Cart will be created.
+
+### View Shopping Cart
+
+* As a logged in user, I want to be able to view all the products in my current Shopping Cart.
+
+### Updating Shopping Cart
+
+* As a logged in user, I want to be able to edit my Shopping Cart.
+  * When I'm on the `/product/<int:id>` page: 
+    * I can add the product to my Shopping Cart.
+      * If the product is already in my cart, the quantity will update.
+  * When I'm on the `user/<int:id>/cart` page:
+    * I can update the quantity of a product.
+    * I can remove a product.
+  * I want to be able to complete the purchase transaction.
+
+### Deleting Shopping Cart
+
+* As a logged in user, I want to be able to delete my Shopping Cart.
+  * If I don't like the products in my Shopping Cart, I want a button that will create a new Shopping Cart.
+
+
+##
+# Future Feature -
 ## Reviews
 
 ### Create Reviews
@@ -87,7 +120,7 @@
 
 * As a logged in or logged out user, I want to be able to view a selection of the most recent reviews for a particular product on the product page
   * When I'm on the /products/<int:id>
-    * I can view the Itsy reviews in order of most recent to least recent review
+    * I can view the Samazon reviews in order of most recent to least recent review
 * As a logged in or logged out user, on an individual product page, I want to be able to view all Reviews for that specific product
 
 ### Updating Reviews
@@ -105,5 +138,5 @@
   * When I'm on the `/products/<int:id>`, or `/users/<int:id>/products` pages:
     * I should be able to click a delete button to delete the review
      * I should not be able to delete reviews I didn't write
-      * So that when I realize I shouldn't have posted a Product, or decide to remove it from the Itsy website, I can easily remove it.
+      * So that when I realize I shouldn't have posted a Product, or decide to remove it from the Samazon website, I can easily remove it.
 * As a logged out user, I shouldn't be able to delete any reviews
