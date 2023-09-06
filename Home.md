@@ -1,1 +1,1 @@
-# Welcome to the Amazoom wiki!
+# Welcome to the Samazon wiki!
