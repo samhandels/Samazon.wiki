@@ -140,3 +140,18 @@
      * I should not be able to delete reviews I didn't write
       * So that when I realize I shouldn't have posted a Product, or decide to remove it from the Samazon website, I can easily remove it.
 * As a logged out user, I shouldn't be able to delete any reviews
+
+##
+## Transactions
+
+* As a logged in user, I want to be able to see my previous Transactions
+  * A transaction should be recorded each time an item in the cart is checked out
+* As a logged out user, I should not be able to view transactions
+
+##
+## Search
+* Logged in users can search for products by name, category or description and view a list of all products that relate to what was input in the search field
+
+##
+## AWS Implementation
+* When creating a new product, logged in users can upload image files of approved file extensions.
